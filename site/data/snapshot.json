@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-12T04:18:21.545Z",
-  "today": "2026-12-11",
-  "revision": 11,
-  "revisedAt": "2026-12-12T04:18:21.545Z",
-  "membershipVerifiedAt": "2026-12-12T04:18:21.545Z",
-  "membershipSource": "NCSL",
+  "checkedAt": "2026-12-13T02:59:34.552Z",
+  "today": "2026-12-12",
+  "revision": 12,
+  "revisedAt": "2026-12-13T02:59:34.552Z",
+  "membershipVerifiedAt": "2026-12-13T02:59:34.552Z",
+  "membershipSource": "National Popular Vote and MediaWiki",
   "links": {
     "membership": "https://www.ncsl.org/elections-and-campaigns/national-popular-vote",
     "allocation": "https://www.archives.gov/electoral-college/allocation",
@@ -49,15 +49,15 @@
     "estimates": [
       {
         "name": "Lower",
-        "probability": 0.027930968363185156
+        "probability": 0.02781804663362651
       },
       {
         "name": "Central",
-        "probability": 0.13228324068754171
+        "probability": 0.13197199378802923
       },
       {
         "name": "Higher",
-        "probability": 0.354006289026212
+        "probability": 0.35360795571023135
       }
     ],
     "minimumPaths": [
@@ -335,10 +335,10 @@
         "stage": "Awaiting new filing",
         "windowEnd": "2027-05-31",
         "limitedWindow": false,
-        "estimate": 0.5253762264130458,
+        "estimate": 0.5222140798418436,
         "range": [
-          0.3300678876572044,
-          0.7135190510606281
+          0.32725489008782965,
+          0.7108977887748893
         ]
       }
     ]
@@ -346,7 +346,7 @@
   "review": {
     "status": "unavailable",
     "model": "deepseek-v4.1-flash",
-    "digest": "fabe08ef8a8fc7b977723206f97d897dc11cf17f6f56fd25584bef75befe82c1",
+    "digest": "0c3794aec165b5798873d49b88636df005b37112131bb91cbc3484cbae37f8c4",
     "items": {
       "news-5d04a3403c7b6f": {
         "tag": "Legal analysis",
@@ -483,6 +483,15 @@
       "id": "news-29ee0723a9e5d6"
     },
     {
+      "title": "National Popular Vote Interstate Compact | Definition, Electoral College, Popular Vote, & Facts",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpRFN1SVBRUTZac1Z0XzlPVWI3UUpubHpFZHlwWVh0ZUxPRWlSWmx3UW5GQkowVnFnT0lRdFEzLUNRVXQ3bHROWlR1Z29EQVBGZ2hCMDJyNV9rVkdld1BRdXNFQm1OZEFtNW9TejVtZk5IbV9od2E0N2YzbW81UQ?oc=5",
+      "date": "2026-12-09",
+      "related": false,
+      "states": [],
+      "id": "news-58aba68d2ea012"
+    },
+    {
       "title": "Republicans Shouldn’t Fall for National Popular Vote",
       "source": "Townhall",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1o5UGdUcThsbkh2eEM1Q1JYTmJibHB4X2RDRURNeVEzc3BaZWtuZk9fcDkzZW54N2QyRDA0YzVSMXAzS01KUEpkTWFoYkVidVZVLUY0WU5oamdhQ1BZdFpYQXhiTnNnZDV0b2ZldTdyRWREbGFad0tWb1c5LVFuUVd4dzdCTE4yMXhCVTNsY3hHMTBhODVGczU5QVJYR3RYVjdwRUQzb2I0SGV1Sk1MSHpueS1PX0U?oc=5",
@@ -490,6 +499,15 @@
       "related": false,
       "states": [],
       "id": "news-666c8bd31309cb"
+    },
+    {
+      "title": "Think five words that most people have never heard of: National Popular Vote Interstate Compact.",
+      "source": "Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWDB3QkVaOTdkZDVVODRuXzFYZnFWbnVaU3ZlcXNRRzNOTGJsbkZzRDRMa3liRUU4Z2VXTDRnUGtlMmVHX3k5VGhCY1F6REZpRGkzUFJlZUY1VFdWdGozM3VKNTdleXlES3k4SVpGYmg4TlZ0Y3VBZzI1NU1ySGIya2R0UmZkZFFHWnFXUGh1b084cW9lNnl4UmNiNzlkVkU0eXhsdzhqclA4NjdCQUplb0pGRHItOVY4Z042NVdGekpaTHVn?oc=5",
+      "date": "2026-12-09",
+      "related": false,
+      "states": [],
+      "id": "news-a67657f7665fa7"
     },
     {
       "title": "Why Alabama Should Fear the National Popular Vote Compact",
@@ -985,158 +1003,138 @@
       "related": false,
       "states": [],
       "id": "news-f16fc498382ad3"
-    },
-    {
-      "title": "National Popular Vote Interstate Compact – Is It Even Legal?",
-      "source": "Liberty Nation News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjU4QTZNbUVRUTJiRkp4dWdPdVFUVTBDWkpjLUJwXzJMU2xQQVFTZXo2NnRvWE1xV1Itc2ZnMkFYNlp2UEVQWkJiY2REZS1RMDhEaTE0WXhBTFZaR2Zqcm9wRmhGWmNRb0hsNGctOWc5N210U3NCY3Jfbi11alhJQnVTMVNOWDBTMHBiSWtwekZrdw?oc=5",
-      "date": "2026-11-19",
-      "related": false,
-      "states": [],
-      "id": "news-fda9f21852a5c8"
-    },
-    {
-      "title": "Should Wisconsin join popular vote compact?",
-      "source": "Journal Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUndnVGxWRHp0THBmOFZVUlFXNDU1aXRZZ2tvYUY2QjhXUDJITXQtMTRJbkJzdS1qMUxQdnIwbGNZTndWYVNYSHhqQkgzd09QN1B1ZDJjekhGZDZMSXQtaGxydTktelN2LTdXVDd3emxXR1JPdTV2dVRfSENiUFl4U2hUSnNFMmFNeDZUemU2aWRjSlR3RXdwOEdqX29uWkNhQ09yVg?oc=5",
-      "date": "2026-11-18",
-      "related": false,
-      "states": [
-        "WI"
-      ],
-      "id": "news-1733e372a5527f"
     }
   ],
   "feeds": {
     "Compact membership · National Popular Vote": {
       "url": "https://www.nationalpopularvote.com/state-status",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
     },
-    "Bill leads · WI": {
-      "url": "https://www.nationalpopularvote.com/state/wi",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Bill leads · PA": {
-      "url": "https://www.nationalpopularvote.com/state/pa",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Bill leads · MI": {
-      "url": "https://www.nationalpopularvote.com/state/mi",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Bill discovery · MediaWiki API": {
-      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=National_Popular_Vote_Interstate_Compact&prop=text%7Crevid&formatversion=2&format=json",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "News · Nevada": {
-      "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20%22Nevada%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "News · Pennsylvania": {
-      "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20%22Pennsylvania%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Official bill search · Wisconsin Assembly": {
-      "url": "https://docs.legis.wisconsin.gov/2027/proposals/reg/asm/bill",
+    "Compact membership · NCSL": {
+      "url": "https://www.ncsl.org/elections-and-campaigns/national-popular-vote",
       "status": "unavailable",
-      "lastSuccess": null
-    },
-    "Official bill search · Wisconsin Senate": {
-      "url": "https://docs.legis.wisconsin.gov/2027/proposals/reg/sen/bill",
-      "status": "unavailable",
-      "lastSuccess": null
-    },
-    "Official bill search · Michigan": {
-      "url": "https://www.legislature.mi.gov/Search/ExecuteSearch?contentFullText=%22national+popular+vote%22&docTypes=Bills&sessions=2027-2028",
-      "status": "ok",
       "lastSuccess": "2026-12-12T04:18:21.545Z"
     },
     "Bill leads · NV": {
       "url": "https://www.nationalpopularvote.com/state/nv",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Bill leads · AZ": {
-      "url": "https://www.nationalpopularvote.com/state/az",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "News · National": {
-      "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20(compact%20OR%20interstate)%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
     },
     "Official bill search · Nevada": {
       "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/HomeBill/BillsTab?PageSize=2147483647&Filters.DisplayTitles=true",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Change feed · WI": {
-      "url": "https://api.statescan.org/v1/states/WI/changes.rss",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Change feed · AZ": {
-      "url": "https://api.statescan.org/v1/states/AZ/changes.rss",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Change feed · NV": {
-      "url": "https://api.statescan.org/v1/states/NV/changes.rss",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Change feed · MI": {
-      "url": "https://api.statescan.org/v1/states/MI/changes.rss",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
-    "Change feed · PA": {
-      "url": "https://api.statescan.org/v1/states/PA/changes.rss",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
     },
     "Official bill search · Pennsylvania": {
       "url": "https://www.palegis.us/legislation/bills/bill-keyword-search?searchBy=keyword&sessYr=2027&sessInd=0&keyword=national+popular+vote&searchType=text&billType=B",
       "status": "unavailable",
       "lastSuccess": null
     },
-    "Compact membership · NCSL": {
-      "url": "https://www.ncsl.org/elections-and-campaigns/national-popular-vote",
-      "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
-    },
     "News · Wisconsin": {
       "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20%22Wisconsin%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
     },
     "News · Arizona": {
       "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20%22Arizona%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "News · Nevada": {
+      "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20%22Nevada%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "News · Pennsylvania": {
+      "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20%22Pennsylvania%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Bill discovery · MediaWiki API": {
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=National_Popular_Vote_Interstate_Compact&prop=text%7Crevid&formatversion=2&format=json",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Official bill search · Michigan": {
+      "url": "https://www.legislature.mi.gov/Search/ExecuteSearch?contentFullText=%22national+popular+vote%22&docTypes=Bills&sessions=2027-2028",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
     },
     "News · Michigan": {
       "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20%22Michigan%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "News · National": {
+      "url": "https://news.google.com/rss/search?q=%22national%20popular%20vote%22%20(compact%20OR%20interstate)%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Change feed · AZ": {
+      "url": "https://api.statescan.org/v1/states/AZ/changes.rss",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Bill leads · WI": {
+      "url": "https://www.nationalpopularvote.com/state/wi",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Bill leads · AZ": {
+      "url": "https://www.nationalpopularvote.com/state/az",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Bill leads · PA": {
+      "url": "https://www.nationalpopularvote.com/state/pa",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Change feed · WI": {
+      "url": "https://api.statescan.org/v1/states/WI/changes.rss",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Bill leads · MI": {
+      "url": "https://www.nationalpopularvote.com/state/mi",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Change feed · MI": {
+      "url": "https://api.statescan.org/v1/states/MI/changes.rss",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Change feed · NV": {
+      "url": "https://api.statescan.org/v1/states/NV/changes.rss",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Change feed · PA": {
+      "url": "https://api.statescan.org/v1/states/PA/changes.rss",
+      "status": "ok",
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
+    },
+    "Official bill search · Wisconsin Senate": {
+      "url": "https://docs.legis.wisconsin.gov/2027/proposals/reg/sen/bill",
+      "status": "unavailable",
+      "lastSuccess": null
+    },
+    "Official bill search · Wisconsin Assembly": {
+      "url": "https://docs.legis.wisconsin.gov/2027/proposals/reg/asm/bill",
+      "status": "unavailable",
+      "lastSuccess": null
     },
     "Official bill · PA 2025 HB 270": {
       "url": "https://www.palegis.us/legislation/bills/2025/hb0270",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
     },
     "Official bill · MI 2025 HB 6213": {
       "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6213&printerFriendly=true",
       "status": "ok",
-      "lastSuccess": "2026-12-12T04:18:21.545Z"
+      "lastSuccess": "2026-12-13T02:59:34.552Z"
     }
   },
   "wikiRevision": 1390484314,
